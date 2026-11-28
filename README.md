@@ -10,6 +10,20 @@
 
 <p align="center">Based in Ukraine, open to remote opportunities. Always open to a conversation, a meeting or a game of chess.</p>
 
+<table align="center">
+  <tr>
+    <td>
+      <h3>Education & Certifications</h3>
+      <ul>
+        <li><b>Master's & Bachelor's in International Economic Relations</b> — V. N. Karazin Kharkiv National University</li>
+        <li><b>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</b> — 2026</li>
+        <li><b><a href="https://www.credly.com/badges/88c0adfb-a1e6-41d2-8ba1-291a90216594/linked_in_profile">CompTIA Data+</b> — 2026</li>
+        <li><b><a href="https://coursera.org/share/9c9f1bcd02bb49b1d68ea37dd7c6d49e">Meta Data Analyst</a></b> — 2026</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 <h1 align="center">Projects</h1>
 
 <table>
