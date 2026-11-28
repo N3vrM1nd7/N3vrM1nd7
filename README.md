@@ -16,9 +16,9 @@
       <h3>Education & Certifications</h3>
       <ul>
         <li><b>Master's & Bachelor's in International Economic Relations</b> — V. N. Karazin Kharkiv National University</li>
-        <li><b>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</b> — 2026</li>
-        <li><b><a href="https://www.credly.com/badges/88c0adfb-a1e6-41d2-8ba1-291a90216594/linked_in_profile">CompTIA Data+</b> — 2026</li>
-        <li><b><a href="https://coursera.org/share/9c9f1bcd02bb49b1d68ea37dd7c6d49e">Meta Data Analyst</a></b> — 2026</li>
+        <li><b><a href="https://learn.microsoft.com/en-us/users/n3vrm1nd-2191/credentials/735a8409a6aa40f5?ref=https%3A%2F%2Fwww.linkedin.com%2F">Microsoft Certified: Power BI Data Analyst Associate (PL-300)</b> - 2026</li>
+        <li><b><a href="https://www.credly.com/badges/88c0adfb-a1e6-41d2-8ba1-291a90216594/linked_in_profile">CompTIA Data+</b> - 2026</li>
+        <li><b><a href="https://coursera.org/share/9c9f1bcd02bb49b1d68ea37dd7c6d49e">Meta Data Analyst</a></b> - 2026</li>
       </ul>
     </td>
   </tr>
