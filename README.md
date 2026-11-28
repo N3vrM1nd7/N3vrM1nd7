@@ -25,6 +25,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="[ССЫЛКА_НА_GOOGLE_DRIVE](https://drive.google.com/file/d/1Es_5Zl5MLaz5dI-VsxCfvVgmlU_QQNj3/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-Open%20CV-F28C28?style=for-the-badge" height="42" alt="Open CV" />
+  </a>
+</p>
+
 <h1 align="center">Projects</h1>
 
 <table>
